@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Explicitly include classes we need */
+@layer components {
+  .bg-white { 
+    background-color: #fff !important; 
+  }
+  .rounded-xl { 
+    border-radius: 0.75rem !important; 
+  }
+  .shadow-2xl { 
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important; 
+  }
+}
+
+/* Custom scrollbar for chat/long content */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
